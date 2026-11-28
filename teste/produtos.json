@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T19:57:45-03:00",
+  "gerado_em": "2026-11-28T20:00:10-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -124,9 +124,9 @@
       "categoria": "Acessórios",
       "marca": "",
       "descricao": "Compressor portátil para calibrar pneus de carro, moto, bicicleta e bolas. Calibragem rápida, sem depender de posto.",
-      "oferta": "",
+      "oferta": "promo",
       "preco": 90.0,
-      "preco_antigo": null,
+      "preco_antigo": 100.0,
       "status": "disponivel",
       "fotos": [
         {
