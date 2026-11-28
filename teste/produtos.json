@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T19:55:18-03:00",
+  "gerado_em": "2026-11-28T19:56:05-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -315,9 +315,9 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "Parafusadeira e furadeira sem fio 48V com potência de 340W, torque máximo de 35Nm, duas velocidades de rotação (0–650 rpm / 0–1400 rpm), mandril de aperto rápido de 10 mm e iluminação LED frontal embutida. Acompanha 2 baterias 48V de longa duração, carregador bivolt (127/220V), bits fenda e philips, brocas para aço e madeira, soquetes, prolongador flexível e maleta rígida organizadora.",
-      "oferta": "",
-      "preco": 169.0,
-      "preco_antigo": null,
+      "oferta": "black",
+      "preco": 149.0,
+      "preco_antigo": 169.0,
       "status": "disponivel",
       "fotos": [
         {
