@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T20:26:57-03:00",
+  "gerado_em": "2026-11-28T20:31:01-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -211,6 +211,24 @@
         {
           "tipo": "imagem",
           "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122135800-b496b8010d.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-mx11k27o-8i4sv",
+      "nome": "Filtro de Linha Régua 2 Metros com 4 Tomadas + 3 Portas USB",
+      "categoria": "Eletrônicos",
+      "marca": "",
+      "descricao": "Acabe com a falta de tomadas perto da cama, mesa de trabalho, computador ou sala! Filtro de linha com cabo longo de 2 metros, 4 tomadas padrão brasileiro (2 e 3 pinos) e 3 entradas USB integradas para carregar celulares e eletrônicos direto sem precisar de caixinha de carregador. Bivolt automático (110V/220V), com botão geral Liga/Desliga e proteção contra surtos de energia.\n\n✅ Cabo longo de 2 metros com 4 tomadas + 3 saídas USB\n✅ Botão geral Liga/Desliga com indicador luminoso e proteção contra surtos\n✅ Bivolt automático (ideal para setup PC, TV, quarto e escritório)",
+      "oferta": "ultimas",
+      "preco": 45.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128203019-a024ea20d1.jpg",
           "legenda": ""
         }
       ]
