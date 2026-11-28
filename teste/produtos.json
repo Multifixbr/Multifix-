@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T20:21:49-03:00",
+  "gerado_em": "2026-11-28T20:24:55-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -257,6 +257,34 @@
         {
           "tipo": "imagem",
           "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128195149-e91189971e.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-2ad0800e60f1",
+      "nome": "Fone de Ouvido KZ EDX Pro X",
+      "categoria": "Acessórios",
+      "marca": "KZ EDX PRO X",
+      "descricao": "Qualidade sonora profissional com graves encorpados, agudos nítidos e excelente isolamento acústico! O fone intra-auricular KZ EDX Pro é ideal para músicos (retorno de palco/igreja), edição de áudio, jogos no PC/celular e para quem busca áudio muito superior aos fones comuns. Cabo removível reforçado com encaixe firme atrás da orelha.\n\n✅ Driver dinâmico de alta definição + isolamento passivo de ruído\n✅ Plugue P2 universal (celular, mesa de som, PC e notebook)",
+      "oferta": "black",
+      "preco": 70.0,
+      "preco_antigo": 90.0,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128202422-5bd4033796.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128202422-3238e84847.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128202422-9e921cafbf.jpg",
           "legenda": ""
         }
       ]
