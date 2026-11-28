@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T20:17:04-03:00",
+  "gerado_em": "2026-11-28T20:18:35-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -257,6 +257,44 @@
         {
           "tipo": "imagem",
           "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128195149-e91189971e.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-83cf851821a5",
+      "nome": "JOGO DE CHAVE BOCA E ESTRELA 6 a 22MM",
+      "categoria": "Ferramentas",
+      "marca": "Black Tools",
+      "descricao": "Kit essencial para mecânica automotiva, moto, bicicleta, oficina e reparos domésticos! Jogo de chaves combinadas (um lado boca fixa e o outro lado estrela/anel) cobrindo as medidas principais de 6mm a 22mm. Fabricadas em aço resistente para dar firmeza no aperto e soltar porcas e parafusos sem espanar.\n\n✅ Medidas essenciais de 6mm a 22mm (boca fixa + estrela no mesmo cabo)\n✅ Material resistente de alta durabilidade para uso pesado ou em casa\n✅ Ideal para carro, moto, oficina e manutenção geral",
+      "oferta": "",
+      "preco": 100.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261123102202-60df1f18ce.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261123102202-bea625fc7a.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261123102202-57815116a1.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261123102202-75233b6bb1.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261123102202-b7ff123665.jpg",
           "legenda": ""
         }
       ]
