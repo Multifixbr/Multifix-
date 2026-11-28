@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T20:06:21-03:00",
+  "gerado_em": "2026-11-28T20:08:12-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -76,6 +76,29 @@
         {
           "tipo": "imagem",
           "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122135108-f07d44e2a5.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-8d35edcb8cfc",
+      "nome": "Carro de Controle Off Road",
+      "categoria": "Acessórios",
+      "marca": "",
+      "descricao": "Diversão garantida dentro de casa ou ao ar livre! Carrinho de controle remoto Off Road DK087 (24,5 cm) com suspensão de molas, faróis em LED e controle estilo pistola com alcance de até 100 metros. Já vai com bateria recarregável 3.7V e cabo USB inclusos (cerca de 30 min de autonomia sem precisar gastar comprando pilhas para o carrinho).\n\n✅ Bateria recarregável + Cabo USB inclusos (zero gasto com pilha)\n✅ Controle pistola de longo alcance \n✅ Suspensão com molas + Faróis LED",
+      "oferta": "black",
+      "preco": 140.0,
+      "preco_antigo": 150.0,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128194901-f5d10f5d1e.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128194901-9c34db27ed.jpg",
           "legenda": ""
         }
       ]
