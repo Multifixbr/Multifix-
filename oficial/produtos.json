@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T20:05:57-03:00",
+  "gerado_em": "2026-11-28T20:24:38-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -76,6 +76,57 @@
         {
           "tipo": "imagem",
           "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122135108-f07d44e2a5.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-8d35edcb8cfc",
+      "nome": "Carro de Controle Off Road",
+      "categoria": "Acessórios",
+      "marca": "",
+      "descricao": "Diversão garantida dentro de casa ou ao ar livre! Carrinho de controle remoto Off Road DK087 (24,5 cm) com suspensão de molas, faróis em LED e controle estilo pistola com alcance de até 100 metros. Já vai com bateria recarregável 3.7V e cabo USB inclusos (cerca de 30 min de autonomia sem precisar gastar comprando pilhas para o carrinho).\n\n✅ Bateria recarregável + Cabo USB inclusos (zero gasto com pilha)\n✅ Controle pistola de longo alcance \n✅ Suspensão com molas + Faróis LED",
+      "oferta": "black",
+      "preco": 140.0,
+      "preco_antigo": 150.0,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128194901-f5d10f5d1e.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128194901-9c34db27ed.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-9ce2c7e6d7c3",
+      "nome": "Case Gaveta Externa USB 3.0 para HD e SSD 2.5\"",
+      "categoria": "Acessórios",
+      "marca": "",
+      "descricao": "Transforme qualquer HD ou SSD de notebook (padrão SATA 2.5\") em um HD Externo portátil de alta velocidade! Basta encaixar o disco dentro da case e plugar o cabo USB no PC, notebook, Smart TV ou videogame — reconhece na hora sem precisar instalar programas. (Obs.: acompanha apenas a case protetora + cabo USB; não inclui HD ou SSD interno).\n\n✅ Compatível com HD e SSD SATA 2.5\" (de notebook)\n✅ Conexão USB 3.0 de transferência rápida (Plug & Play)\n✅ Design compacto, leve e resistente com cabo USB incluso",
+      "oferta": "",
+      "preco": 35.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128201435-8d7ac1b822.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128201435-ad6dcaac8a.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128201435-eba2260915.jpg",
           "legenda": ""
         }
       ]
@@ -183,6 +234,95 @@
         {
           "tipo": "imagem",
           "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122140151-4ae575e23b.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-1e5540afcb2e",
+      "nome": "Fone de Ouvido Bluetooth Sem Fio - Bettdow",
+      "categoria": "Acessórios",
+      "marca": "Bettdow",
+      "descricao": "Fone de ouvido Bluetooth sem fio Bettdow com som estéreo limpo, graves definidos e microfone integrado para ligações, treinos, corrida, estudo e uso diário. Acompanha estojo carregador compacto que recarrega os fones no bolso, com pareamento rápido no Android e iPhone.\n\n✅ Conexão Bluetooth estável sem fios atrapalhando\n✅ Microfone embutido para chamadas e áudios no WhatsApp\n✅ Estojo carregador portátil + cabo USB inclusos",
+      "oferta": "promo",
+      "preco": 50.0,
+      "preco_antigo": 55.0,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128195149-ad548ec4e3.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128195149-e91189971e.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-2ad0800e60f1",
+      "nome": "Fone de Ouvido KZ EDX Pro X",
+      "categoria": "Acessórios",
+      "marca": "KZ EDX PRO X",
+      "descricao": "Qualidade sonora profissional com graves encorpados, agudos nítidos e excelente isolamento acústico! O fone intra-auricular KZ EDX Pro é ideal para músicos (retorno de palco/igreja), edição de áudio, jogos no PC/celular e para quem busca áudio muito superior aos fones comuns. Cabo removível reforçado com encaixe firme atrás da orelha.\n\n✅ Driver dinâmico de alta definição + isolamento passivo de ruído\n✅ Plugue P2 universal (celular, mesa de som, PC e notebook)",
+      "oferta": "black",
+      "preco": 70.0,
+      "preco_antigo": 90.0,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128202422-5bd4033796.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128202422-3238e84847.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128202422-9e921cafbf.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-83cf851821a5",
+      "nome": "JOGO DE CHAVE BOCA E ESTRELA 6 a 22MM",
+      "categoria": "Ferramentas",
+      "marca": "Black Tools",
+      "descricao": "Kit essencial para mecânica automotiva, moto, bicicleta, oficina e reparos domésticos! Jogo de chaves combinadas (um lado boca fixa e o outro lado estrela/anel) cobrindo as medidas principais de 6mm a 22mm. Fabricadas em aço resistente para dar firmeza no aperto e soltar porcas e parafusos sem espanar.\n\n✅ Medidas essenciais de 6mm a 22mm (boca fixa + estrela no mesmo cabo)\n✅ Material resistente de alta durabilidade para uso pesado ou em casa\n✅ Ideal para carro, moto, oficina e manutenção geral",
+      "oferta": "",
+      "preco": 100.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261123102202-60df1f18ce.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261123102202-bea625fc7a.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261123102202-57815116a1.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261123102202-75233b6bb1.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261123102202-b7ff123665.jpg",
           "legenda": ""
         }
       ]
@@ -487,17 +627,17 @@
       "fotos": [
         {
           "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122142241-fefb49ab38.jpg",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128202109-9f5dc296ad.jpg",
           "legenda": ""
         },
         {
           "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122142241-3436df8322.jpg",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128202109-7eaa5ee8a4.jpg",
           "legenda": ""
         },
         {
           "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122142241-77d8e66f93.jpg",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128202109-10c0cbeff1.jpg",
           "legenda": ""
         }
       ]
