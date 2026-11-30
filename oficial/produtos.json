@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30T09:55:04-03:00",
+  "gerado_em": "2026-11-30T12:44:14-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -70,12 +70,17 @@
       "fotos": [
         {
           "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122135108-a15208d079.jpg",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261130124116-5752868482.jpg",
           "legenda": ""
         },
         {
           "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122135108-f07d44e2a5.jpg",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261130124116-f402637fe6.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261130124116-ebed17deca.jpg",
           "legenda": ""
         }
       ]
@@ -116,17 +121,12 @@
       "fotos": [
         {
           "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128201435-8d7ac1b822.jpg",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261130124405-4d07a96543.jpg",
           "legenda": ""
         },
         {
           "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128201435-ad6dcaac8a.jpg",
-          "legenda": ""
-        },
-        {
-          "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128201435-eba2260915.jpg",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261130124405-b6d0df276c.jpg",
           "legenda": ""
         }
       ]
@@ -228,7 +228,12 @@
       "fotos": [
         {
           "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128203019-a024ea20d1.jpg",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261130124222-6885b11176.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261130124222-e03daa789d.jpg",
           "legenda": ""
         }
       ]
@@ -269,12 +274,17 @@
       "fotos": [
         {
           "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128195149-ad548ec4e3.jpg",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261130124307-76876b5302.jpg",
           "legenda": ""
         },
         {
           "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261128195149-e91189971e.jpg",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261130124307-823c5aedb9.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261130124307-3bd40fabeb.jpg",
           "legenda": ""
         }
       ]
