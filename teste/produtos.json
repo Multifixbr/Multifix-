@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T08:09:14-03:00",
+  "gerado_em": "2026-12-02T08:12:21-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -445,10 +445,10 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 60.0,
       "preco_antigo": null,
-      "status": "disponivel",
+      "status": "esgotado",
       "fotos": [
         {
           "tipo": "imagem",
