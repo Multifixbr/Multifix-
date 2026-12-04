@@ -1,39 +1,6 @@
 {
-  "gerado_em": "2026-11-30T12:44:14-03:00",
+  "gerado_em": "2026-12-03T23:56:12-03:00",
   "produtos": [
-    {
-      "id": "p-67e7ad20d8e1",
-      "nome": "Caixa de som Bluetooth Portátil 50W",
-      "categoria": "Eletrônicos",
-      "marca": "",
-      "descricao": "Caixa de som multimídia Xtrad CS-29, sem fio, com LED RGB, bluetooth, TWS, entrada USB, cartão TF e rádio FM. Potência de 50W.",
-      "oferta": "black",
-      "preco": 135.0,
-      "preco_antigo": 150.0,
-      "status": "esgotado",
-      "fotos": [
-        {
-          "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/photo-mwqrlivv-jjbiw.jpg",
-          "legenda": ""
-        },
-        {
-          "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122134114-713a56519f.jpg",
-          "legenda": ""
-        },
-        {
-          "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122134114-38228aded7.jpg",
-          "legenda": ""
-        },
-        {
-          "tipo": "imagem",
-          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122134114-ef9576455a.jpg",
-          "legenda": ""
-        }
-      ]
-    },
     {
       "id": "p-d3ae639b5f5f",
       "nome": "Carregador de Bateria 12 V",
@@ -326,7 +293,7 @@
       "oferta": "",
       "preco": 100.0,
       "preco_antigo": null,
-      "status": "disponivel",
+      "status": "esgotado",
       "fotos": [
         {
           "tipo": "imagem",
@@ -417,7 +384,7 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "Kit com 46 peças: chave catraca reversível, soquetes, extensões, bits e chaves hexagonais. Para reparos automotivos e manutenção em casa ou na oficina.",
-      "oferta": "",
+      "oferta": "ultimas",
       "preco": 60.0,
       "preco_antigo": null,
       "status": "disponivel",
@@ -445,10 +412,10 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 60.0,
       "preco_antigo": null,
-      "status": "disponivel",
+      "status": "esgotado",
       "fotos": [
         {
           "tipo": "imagem",
