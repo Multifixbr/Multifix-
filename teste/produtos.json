@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-03T09:06:11-03:00",
+  "gerado_em": "2026-12-04T00:00:32-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -40,9 +40,9 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "Carregador inteligente 12V para baterias de carro, moto e utilitários (4Ah a 100Ah). Bivolt, com display digital e proteção contra curto-circuito, polaridade invertida e sobrecarga.",
-      "oferta": "promo",
-      "preco": 90.0,
-      "preco_antigo": 100.0,
+      "oferta": "",
+      "preco": 100.0,
+      "preco_antigo": null,
       "status": "disponivel",
       "fotos": [
         {
@@ -91,9 +91,9 @@
       "categoria": "Acessórios",
       "marca": "",
       "descricao": "Diversão garantida dentro de casa ou ao ar livre! Carrinho de controle remoto Off Road DK087 (24,5 cm) com suspensão de molas, faróis em LED e controle estilo pistola com alcance de até 100 metros. Já vai com bateria recarregável 3.7V e cabo USB inclusos (cerca de 30 min de autonomia sem precisar gastar comprando pilhas para o carrinho).\n\n✅ Bateria recarregável + Cabo USB inclusos (zero gasto com pilha)\n✅ Controle pistola de longo alcance \n✅ Suspensão com molas + Faróis LED",
-      "oferta": "black",
-      "preco": 140.0,
-      "preco_antigo": 150.0,
+      "oferta": "",
+      "preco": 150.0,
+      "preco_antigo": null,
       "status": "disponivel",
       "fotos": [
         {
@@ -175,9 +175,9 @@
       "categoria": "Acessórios",
       "marca": "",
       "descricao": "Compressor portátil para calibrar pneus de carro, moto, bicicleta e bolas. Calibragem rápida, sem depender de posto.",
-      "oferta": "promo",
-      "preco": 90.0,
-      "preco_antigo": 100.0,
+      "oferta": "",
+      "preco": 100.0,
+      "preco_antigo": null,
       "status": "disponivel",
       "fotos": [
         {
@@ -267,9 +267,9 @@
       "categoria": "Acessórios",
       "marca": "Bettdow",
       "descricao": "Fone de ouvido Bluetooth sem fio Bettdow com som estéreo limpo, graves definidos e microfone integrado para ligações, treinos, corrida, estudo e uso diário. Acompanha estojo carregador compacto que recarrega os fones no bolso, com pareamento rápido no Android e iPhone.\n\n✅ Conexão Bluetooth estável sem fios atrapalhando\n✅ Microfone embutido para chamadas e áudios no WhatsApp\n✅ Estojo carregador portátil + cabo USB inclusos",
-      "oferta": "promo",
-      "preco": 50.0,
-      "preco_antigo": 55.0,
+      "oferta": "",
+      "preco": 55.0,
+      "preco_antigo": null,
       "status": "disponivel",
       "fotos": [
         {
@@ -295,9 +295,9 @@
       "categoria": "Acessórios",
       "marca": "KZ EDX PRO X",
       "descricao": "Qualidade sonora profissional com graves encorpados, agudos nítidos e excelente isolamento acústico! O fone intra-auricular KZ EDX Pro é ideal para músicos (retorno de palco/igreja), edição de áudio, jogos no PC/celular e para quem busca áudio muito superior aos fones comuns. Cabo removível reforçado com encaixe firme atrás da orelha.\n\n✅ Driver dinâmico de alta definição + isolamento passivo de ruído\n✅ Plugue P2 universal (celular, mesa de som, PC e notebook)",
-      "oferta": "black",
-      "preco": 70.0,
-      "preco_antigo": 90.0,
+      "oferta": "",
+      "preco": 90.0,
+      "preco_antigo": null,
       "status": "disponivel",
       "fotos": [
         {
@@ -483,9 +483,9 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "Parafusadeira e furadeira sem fio 48V com potência de 340W, torque máximo de 35Nm, duas velocidades de rotação (0–650 rpm / 0–1400 rpm), mandril de aperto rápido de 10 mm e iluminação LED frontal embutida. Acompanha 2 baterias 48V de longa duração, carregador bivolt (127/220V), bits fenda e philips, brocas para aço e madeira, soquetes, prolongador flexível e maleta rígida organizadora.",
-      "oferta": "black",
-      "preco": 149.0,
-      "preco_antigo": 169.0,
+      "oferta": "",
+      "preco": 169.0,
+      "preco_antigo": null,
       "status": "disponivel",
       "fotos": [
         {
@@ -521,9 +521,9 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "Parafusadeira e furadeira de impacto sem fio 20V Deasoon com torque máximo de 42 N.m, motor com núcleo de cobre, 18+1 níveis de ajuste de torque e duas velocidades (0–350 rpm e 0–1.350 rpm) para perfurar e parafusar madeira, metal, plástico e cerâmica com precisão. Acompanha 2 baterias recarregáveis de 1.500 mAh, carregador, jogo de brocas e bits, conector extensor, caixa de acessórios e luz LED integrada para iluminação da área de trabalho.",
-      "oferta": "black",
-      "preco": 149.0,
-      "preco_antigo": 169.0,
+      "oferta": "",
+      "preco": 169.0,
+      "preco_antigo": null,
       "status": "disponivel",
       "fotos": [
         {
@@ -582,9 +582,9 @@
       "categoria": "Acessórios",
       "marca": "",
       "descricao": "Ideal para corridas e treinos com GPS integrado Possui resistência à água 3ATM, Alexa integrada e faz/recebe chamadas direto no pulso. Monitora batimentos, oxigênio no sangue e sono em uma tela grande de 1.85\" com mais de 100 modos esportivos. Bateria de longa duração para até 7 dias de uso.",
-      "oferta": "black",
-      "preco": 215.0,
-      "preco_antigo": 260.0,
+      "oferta": "ultimas",
+      "preco": 260.0,
+      "preco_antigo": null,
       "status": "disponivel",
       "fotos": [
         {
@@ -620,9 +620,9 @@
       "categoria": "Acessórios",
       "marca": "",
       "descricao": "Relógio masculino elegante, resistente a água e com calendário. Estilo executivo para ocasiões sociais e reuniões.",
-      "oferta": "black",
-      "preco": 115.0,
-      "preco_antigo": 140.0,
+      "oferta": "ultimas",
+      "preco": 140.0,
+      "preco_antigo": null,
       "status": "disponivel",
       "fotos": [
         {
