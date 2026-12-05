@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T00:00:32-03:00",
+  "gerado_em": "2026-12-04T17:16:05-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -417,10 +417,10 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "Kit com 46 peças: chave catraca reversível, soquetes, extensões, bits e chaves hexagonais. Para reparos automotivos e manutenção em casa ou na oficina.",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 60.0,
       "preco_antigo": null,
-      "status": "disponivel",
+      "status": "esgotado",
       "fotos": [
         {
           "tipo": "imagem",
