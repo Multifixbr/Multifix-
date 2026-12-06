@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T22:22:30-03:00",
+  "gerado_em": "2026-12-05T22:48:05-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -198,9 +198,9 @@
       "categoria": "Eletrônicos",
       "marca": "",
       "descricao": "Controle sem fio no estilo DualShock 4, compatível com PS4 e PC.",
-      "oferta": "black",
-      "preco": 70.0,
-      "preco_antigo": 100.0,
+      "oferta": "ultimas",
+      "preco": 100.0,
+      "preco_antigo": null,
       "status": "disponivel",
       "fotos": [
         {
