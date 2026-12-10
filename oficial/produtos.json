@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T23:23:55-03:00",
+  "gerado_em": "2026-12-10T15:13:37-03:00",
   "produtos": [
     {
       "id": "p-d3ae639b5f5f",
@@ -84,7 +84,7 @@
       "oferta": "",
       "preco": 35.0,
       "preco_antigo": null,
-      "status": "disponivel",
+      "status": "esgotado",
       "fotos": [
         {
           "tipo": "imagem",
@@ -104,10 +104,10 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "Chave de Impacto Sem Fio Rhovixstar 68VF  entrega força bruta de 580 N.m com encaixe quadrado reforçado de 1/2\" com pino de travamento, soltando porcas e parafusos de rodas de carros, motos e estruturas travadas em segundos.\n-\n✅ Ferramenta 2 em 1 (Impacto + Furadeira/Parafusadeira)\n✅ Painel Digital e Iluminação LED Integrada  \n✅ Maleta Completa Pronta para Uso: Inclui soquetes longos de impacto para rodas, pontas bits (Phillips/Fenda), pino de trava, anel de vedação e fonte bivolt",
-      "oferta": "",
+      "oferta": "ultimas",
       "preco": 245.0,
       "preco_antigo": null,
-      "status": "esgotado",
+      "status": "disponivel",
       "fotos": [
         {
           "tipo": "imagem",
@@ -293,7 +293,7 @@
       "oferta": "",
       "preco": 100.0,
       "preco_antigo": null,
-      "status": "esgotado",
+      "status": "disponivel",
       "fotos": [
         {
           "tipo": "imagem",
