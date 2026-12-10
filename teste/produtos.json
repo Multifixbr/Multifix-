@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10T16:19:42-03:00",
+  "gerado_em": "2026-12-10T16:22:46-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -435,6 +435,82 @@
       ]
     },
     {
+      "id": "p-mww2cjq3-vkpu8",
+      "nome": "Kit Parafusadeira e Furadeira de Impacto Mandril 10mm WF 700K10 W2 Wap com Maleta",
+      "categoria": "Ferramentas",
+      "marca": "",
+      "descricao": "O QUE VEM NA MALETA?\n\n1 Furadeira de impacto WAP 700W.\n\n1 Empunhadura auxiliar.\n\n1 Limitador de profundidade.\n\n1 Chave de mandril.\n\n1 Martelo.\n\n1 Chave Philips.\n\n1 Chave de fenda.\n\n1 Trena de 3 metros.\n\n2 Brocas para madeira.\n\n3 Brocas para alvenaria.\n\n1 Maleta organizadora.",
+      "oferta": "ultimas",
+      "preco": 240.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161413-e4b51bf588.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161413-3c45fa5ff8.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161413-da6b826a15.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161413-1993cf27db.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161413-6bd3cd9d6b.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-mx0r11ru-ic8j4",
+      "nome": "Lavadora de Alta Pressão Potente 1400W Vonder",
+      "categoria": "Ferramentas",
+      "marca": "Vonder",
+      "descricao": "",
+      "oferta": "ultimas",
+      "preco": 400.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161337-74c7f79d3a.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161337-0d3752aafb.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161337-c22b1b6325.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161337-d26a084eac.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161337-ffee1c9eba.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
       "id": "p-3bff5c95ce17",
       "nome": "Maleta de ferramentas Com 12 Ferramentas",
       "categoria": "Ferramentas",
@@ -468,6 +544,44 @@
         {
           "tipo": "imagem",
           "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122141543-e8dab4c493.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-mx0qmn6a-iu0vn",
+      "nome": "Panelas Antiaderente 10 peças Coffe",
+      "categoria": "Casa",
+      "marca": "Imperial",
+      "descricao": "",
+      "oferta": "ultimas",
+      "preco": 245.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161521-398601a8cd.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161521-459f41174b.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161521-82f9714ce4.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161521-1446d4fa26.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161521-c7ff42492e.jpg",
           "legenda": ""
         }
       ]
@@ -544,6 +658,44 @@
         {
           "tipo": "imagem",
           "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122144058-5bf8d8c7fe.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-mwuocpe7-n3zxd",
+      "nome": "Parafusadeira Furadeira De Impacto 21V",
+      "categoria": "Ferramentas",
+      "marca": "Black Tools",
+      "descricao": "",
+      "oferta": "ultimas",
+      "preco": 145.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161649-69f084b325.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161649-a39a59c96d.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161649-304722c3e4.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161649-ed9076b409.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161649-866927b964.jpg",
           "legenda": ""
         }
       ]
