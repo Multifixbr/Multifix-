@@ -1,6 +1,39 @@
 {
-  "gerado_em": "2026-12-14T13:06:10-03:00",
+  "gerado_em": "2026-12-17T10:00:36-03:00",
   "produtos": [
+    {
+      "id": "p-67e7ad20d8e1",
+      "nome": "Caixa de som Bluetooth Portátil 50W",
+      "categoria": "Eletrônicos",
+      "marca": "",
+      "descricao": "Caixa de som multimídia Xtrad CS-29, sem fio, com LED RGB, bluetooth, TWS, entrada USB, cartão TF e rádio FM. Potência de 50W.",
+      "oferta": "ultimas",
+      "preco": 150.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/photo-mwqrlivv-jjbiw.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122134114-713a56519f.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122134114-38228aded7.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122134114-ef9576455a.jpg",
+          "legenda": ""
+        }
+      ]
+    },
     {
       "id": "p-d3ae639b5f5f",
       "nome": "Carregador de Bateria 12 V",
@@ -104,7 +137,7 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "Chave de Impacto Sem Fio Rhovixstar 68VF  entrega força bruta de 580 N.m com encaixe quadrado reforçado de 1/2\" com pino de travamento, soltando porcas e parafusos de rodas de carros, motos e estruturas travadas em segundos.\n-\n✅ Ferramenta 2 em 1 (Impacto + Furadeira/Parafusadeira)\n✅ Painel Digital e Iluminação LED Integrada  \n✅ Maleta Completa Pronta para Uso: Inclui soquetes longos de impacto para rodas, pontas bits (Phillips/Fenda), pino de trava, anel de vedação e fonte bivolt",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 245.0,
       "preco_antigo": null,
       "status": "disponivel",
@@ -188,7 +221,7 @@
       "categoria": "Eletrônicos",
       "marca": "",
       "descricao": "Acabe com a falta de tomadas perto da cama, mesa de trabalho, computador ou sala! Filtro de linha com cabo longo de 2 metros, 4 tomadas padrão brasileiro (2 e 3 pinos) e 3 entradas USB integradas para carregar celulares e eletrônicos direto sem precisar de caixinha de carregador. Bivolt automático (110V/220V), com botão geral Liga/Desliga e proteção contra surtos de energia.\n\n✅ Cabo longo de 2 metros com 4 tomadas + 3 saídas USB\n✅ Botão geral Liga/Desliga com indicador luminoso e proteção contra surtos\n✅ Bivolt automático (ideal para setup PC, TV, quarto e escritório)",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 45.0,
       "preco_antigo": null,
       "status": "disponivel",
@@ -407,7 +440,7 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "O QUE VEM NA MALETA?\n\n1 Furadeira de impacto WAP 700W.\n\n1 Empunhadura auxiliar.\n\n1 Limitador de profundidade.\n\n1 Chave de mandril.\n\n1 Martelo.\n\n1 Chave Philips.\n\n1 Chave de fenda.\n\n1 Trena de 3 metros.\n\n2 Brocas para madeira.\n\n3 Brocas para alvenaria.\n\n1 Maleta organizadora.",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 240.0,
       "preco_antigo": null,
       "status": "disponivel",
@@ -635,7 +668,7 @@
       "categoria": "Ferramentas",
       "marca": "Black Tools",
       "descricao": "",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 145.0,
       "preco_antigo": null,
       "status": "disponivel",
