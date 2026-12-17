@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-14T23:11:24-03:00",
+  "gerado_em": "2026-12-17T08:15:10-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -7,10 +7,10 @@
       "categoria": "Eletrônicos",
       "marca": "",
       "descricao": "Caixa de som multimídia Xtrad CS-29, sem fio, com LED RGB, bluetooth, TWS, entrada USB, cartão TF e rádio FM. Potência de 50W.",
-      "oferta": "",
+      "oferta": "ultimas",
       "preco": 150.0,
       "preco_antigo": null,
-      "status": "esgotado",
+      "status": "disponivel",
       "fotos": [
         {
           "tipo": "imagem",
