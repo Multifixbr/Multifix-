@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T08:15:10-03:00",
+  "gerado_em": "2026-12-18T13:30:46-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -823,10 +823,10 @@
       "categoria": "Acessórios",
       "marca": "",
       "descricao": "Rastreador inteligente Bluetooth UGREEN FineTrack Duo (modelo CM916) com certificação dupla nativa para Apple Find My (iOS 14.5+) e Google Find Hub (Android), permitindo localizar chaves, mochilas, malas de viagem, bicicletas e veículos em tempo real sem mensalidade e sem chip. Equipado com bateria interna recarregável via USB Tipo-C com autonomia de até 365 dias por carga, alarme sonoro de alta",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 100.0,
       "preco_antigo": null,
-      "status": "disponivel",
+      "status": "esgotado",
       "fotos": [
         {
           "tipo": "imagem",
