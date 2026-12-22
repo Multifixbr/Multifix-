@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-22T11:07:00-03:00",
+  "gerado_em": "2026-12-22T15:28:00-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -478,10 +478,10 @@
       "categoria": "Ferramentas",
       "marca": "Vonder",
       "descricao": "Lavadora Vonder LAV 1600 para limpar pisos, muros e veículos.\n\nPressão máxima de 1.600 psi para remover sujeira.\nBico ajustável entre jato concentrado e em leque.\nStop Total para desligar o motor ao soltar o gatilho.\nAlça e rodas para transportar o equipamento.\nAcessório para aplicação de detergente.",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 400.0,
       "preco_antigo": null,
-      "status": "disponivel",
+      "status": "esgotado",
       "fotos": [
         {
           "tipo": "imagem",
@@ -623,7 +623,7 @@
       "id": "p-86500427c49e",
       "nome": "PARAFUSADEIRA DEASOON",
       "categoria": "Ferramentas",
-      "marca": "",
+      "marca": "Deasson",
       "descricao": "Parafusadeira e furadeira Deasoon sem fio para perfuração e montagem.\n\nFunção de impacto para aplicações compatíveis.\nDois ajustes de velocidade.\nSeletor de torque para controlar o aperto.\nDuas baterias para alternar durante o trabalho.\nIluminação LED para enxergar a área de trabalho.",
       "oferta": "",
       "preco": 149.0,
