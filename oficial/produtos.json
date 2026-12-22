@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T09:39:33-03:00",
+  "gerado_em": "2026-12-22T11:07:00-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -137,7 +137,7 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "Chave de impacto sem fio para apertar e soltar porcas e parafusos.\n\nEncaixe quadrado de meia polegada com trava para os soquetes.\nSoquetes longos para alcançar porcas de rodas.\nLuz LED para iluminar a área de trabalho.\nDuas baterias para alternar durante o uso.\nMaleta para guardar e transportar a ferramenta e seus acessórios.",
-      "oferta": "",
+      "oferta": "ultimas",
       "preco": 245.0,
       "preco_antigo": null,
       "status": "disponivel",
@@ -198,10 +198,10 @@
       "categoria": "Eletrônicos",
       "marca": "",
       "descricao": "Controle sem fio para jogar no PS4 e em computadores compatíveis.\n\nBluetooth para jogar sem o cabo conectado.\nDois analógicos para controlar movimentos e câmera.\nPainel sensível ao toque para comandos em jogos compatíveis.\nVibração para acompanhar ações de jogos compatíveis.\nBateria recarregável com cabo incluso.",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 100.0,
       "preco_antigo": null,
-      "status": "disponivel",
+      "status": "esgotado",
       "fotos": [
         {
           "tipo": "imagem",
