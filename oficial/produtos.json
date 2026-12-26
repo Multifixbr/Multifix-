@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-26T09:45:21-03:00",
+  "gerado_em": "2026-12-26T13:53:49-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -592,10 +592,10 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "Parafusadeira e furadeira sem fio cadastrada com duas baterias.\n\nDuas baterias incluídas para alternar durante o uso.\nDuas faixas de rotação para tarefas diferentes.\nMandril de aperto rápido de 10 mm.\nLuz LED na frente da ferramenta.\nBits e brocas para aplicações compatíveis.",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 169.0,
       "preco_antigo": null,
-      "status": "disponivel",
+      "status": "esgotado",
       "fotos": [
         {
           "tipo": "imagem",
