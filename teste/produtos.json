@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T09:52:16-03:00",
+  "gerado_em": "2026-12-26T09:45:17-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -592,7 +592,7 @@
       "categoria": "Ferramentas",
       "marca": "",
       "descricao": "Parafusadeira e furadeira sem fio cadastrada com duas baterias.\n\nDuas baterias incluídas para alternar durante o uso.\nDuas faixas de rotação para tarefas diferentes.\nMandril de aperto rápido de 10 mm.\nLuz LED na frente da ferramenta.\nBits e brocas para aplicações compatíveis.",
-      "oferta": "",
+      "oferta": "ultimas",
       "preco": 169.0,
       "preco_antigo": null,
       "status": "disponivel",
@@ -762,10 +762,10 @@
       "categoria": "Acessórios",
       "marca": "",
       "descricao": "Relógio masculino VAVA VOOM para uso diário.\n\nMovimento de quartzo.\nCalendário para consultar a data.\nMostrador de 46 mm.\nPulseira de couro conforme a ficha.\nFivela de aço inoxidável.",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 140.0,
       "preco_antigo": null,
-      "status": "disponivel",
+      "status": "esgotado",
       "fotos": [
         {
           "tipo": "imagem",
