@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-26T13:53:49-03:00",
+  "gerado_em": "2026-12-26T16:56:47-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
       "nome": "Caixa de som Bluetooth Portátil 50W",
-      "categoria": "Eletrônicos",
+      "categoria": "Áudio e Fones",
       "marca": "",
       "descricao": "Caixa de som portátil para ouvir música em casa ou levar para outros ambientes.\n\nBluetooth para reproduzir áudio do celular.\nEntrada USB para ouvir músicas de um pendrive.\nRádio FM para ouvir estações sem depender do celular.\nFunção TWS para parear uma caixa compatível.\nIluminação RGB que pode ser desligada.",
       "oferta": "ultimas",
@@ -37,7 +37,7 @@
     {
       "id": "p-d3ae639b5f5f",
       "nome": "Carregador de Bateria 12 V",
-      "categoria": "Ferramentas",
+      "categoria": "Automotivo e Moto",
       "marca": "",
       "descricao": "Carregador para recarregar baterias automotivas de 12 V compatíveis.\n\nVisor digital para acompanhar a tensão durante a carga.\nModos de carga para diferentes baterias compatíveis.\nEntrada bivolt informada na ficha.",
       "oferta": "",
@@ -60,7 +60,7 @@
     {
       "id": "p-c713280a1de0",
       "nome": "Carregador Rápido 50W",
-      "categoria": "Eletrônicos",
+      "categoria": "Eletrônicos e Informática",
       "marca": "",
       "descricao": "Carregador de tomada para recarregar dispositivos compatíveis.\n\nCarregamento rápido em aparelhos compatíveis.\nCabo USB tipo C incluído.\nCabo de 1 metro para usar o aparelho próximo à tomada.",
       "oferta": "ultimas",
@@ -88,7 +88,7 @@
     {
       "id": "p-8d35edcb8cfc",
       "nome": "Carro de Controle Off Road",
-      "categoria": "Acessórios",
+      "categoria": "Games e Brinquedos",
       "marca": "",
       "descricao": "Carrinho Off Road DK087 com controle remoto para brincadeiras em terrenos variados.\n\nTração 2WD para conduzir em superfícies adequadas.\nSuspensão com molas para lidar com pequenas irregularidades.\nFaróis para acompanhar os movimentos do carrinho.\nControle tipo pistola para dirigir e acelerar.\nBateria recarregável com cabo USB incluso.",
       "oferta": "",
@@ -111,7 +111,7 @@
     {
       "id": "p-9ce2c7e6d7c3",
       "nome": "Case Gaveta Externa USB 3.0 para HD e SSD 2.5\"",
-      "categoria": "Acessórios",
+      "categoria": "Eletrônicos e Informática",
       "marca": "",
       "descricao": "Transforme qualquer HD ou SSD de notebook (padrão SATA 2.5\") em um HD Externo portátil de alta velocidade! Basta encaixar o disco dentro da case e plugar o cabo USB no PC, notebook, Smart TV ou videogame — reconhece na hora sem precisar instalar programas. (Obs.: acompanha apenas a case protetora + cabo USB; não inclui HD ou SSD interno).\n\n✅ Compatível com HD e SSD SATA 2.5\" (de notebook)\n✅ Conexão USB 3.0 de transferência rápida (Plug & Play)\n✅ Design compacto, leve e resistente com cabo USB incluso",
       "oferta": "",
@@ -134,7 +134,7 @@
     {
       "id": "p-c03533c61f66",
       "nome": "CHAVE DE IMPACTO 580 NM",
-      "categoria": "Ferramentas",
+      "categoria": "Ferramentas e Oficina",
       "marca": "",
       "descricao": "Chave de impacto sem fio para apertar e soltar porcas e parafusos.\n\nEncaixe quadrado de meia polegada com trava para os soquetes.\nSoquetes longos para alcançar porcas de rodas.\nLuz LED para iluminar a área de trabalho.\nDuas baterias para alternar durante o uso.\nMaleta para guardar e transportar a ferramenta e seus acessórios.",
       "oferta": "",
@@ -172,7 +172,7 @@
     {
       "id": "p-b8a776231ad0",
       "nome": "Compressor de Ar Portátil",
-      "categoria": "Acessórios",
+      "categoria": "Ferramentas e Oficina",
       "marca": "",
       "descricao": "Compressor portátil para calibrar pneus e inflar itens compatíveis.\n\nBico para pneus incluído.\nAgulha própria para inflar bolas.\nBico adicional para infláveis compatíveis.\nMangueira de ar para conectar o bico ao compressor.\nCabo de recarga incluso.",
       "oferta": "",
@@ -195,7 +195,7 @@
     {
       "id": "p-cd9e7509cdda",
       "nome": "Controle de PS4 e PC",
-      "categoria": "Eletrônicos",
+      "categoria": "Games e Brinquedos",
       "marca": "",
       "descricao": "Controle sem fio para jogar no PS4 e em computadores compatíveis.\n\nBluetooth para jogar sem o cabo conectado.\nDois analógicos para controlar movimentos e câmera.\nPainel sensível ao toque para comandos em jogos compatíveis.\nVibração para acompanhar ações de jogos compatíveis.\nBateria recarregável com cabo incluso.",
       "oferta": "",
@@ -218,7 +218,7 @@
     {
       "id": "p-mx11k27o-8i4sv",
       "nome": "Filtro de Linha Régua 2 Metros com 4 Tomadas + 3 Portas USB",
-      "categoria": "Eletrônicos",
+      "categoria": "Eletrônicos e Informática",
       "marca": "",
       "descricao": "Régua com tomadas e USB para organizar as conexões perto dos seus aparelhos.\n\nQuatro tomadas elétricas para reunir aparelhos compatíveis.\nTrês portas USB para carregar dispositivos compatíveis sem ocupar as tomadas.\nCabo de 2 metros para levar as conexões até a mesa ou bancada.",
       "oferta": "",
@@ -241,7 +241,7 @@
     {
       "id": "p-9eaffc63a5da",
       "nome": "fone capacete V10",
-      "categoria": "Acessórios",
+      "categoria": "Automotivo e Moto",
       "marca": "",
       "descricao": "Fone Bluetooth V10 para ouvir áudio e atender chamadas com capacete compatível.\n\nConexão Bluetooth 5.3 com dispositivos compatíveis.\nBotão físico para ajustar o volume.\nDois tipos de microfone para capacetes abertos ou integrais.\nRecarga por USB tipo C.\nKit de fixação incluso para instalação no capacete.",
       "oferta": "ultimas",
@@ -264,7 +264,7 @@
     {
       "id": "p-1e5540afcb2e",
       "nome": "Fone de Ouvido Bluetooth Sem Fio - Bettdow",
-      "categoria": "Acessórios",
+      "categoria": "Áudio e Fones",
       "marca": "Bettdow",
       "descricao": "Fone sem fio Bettdow J201 para ouvir música, assistir a vídeos e atender chamadas.\n\nBluetooth 5.3 para conectar dispositivos compatíveis.\nEstojo de recarga para guardar e alimentar os fones.\nControles por toque para comandar funções compatíveis.\nMicrofone para chamadas.\nPorta USB tipo C para recarregar o estojo.",
       "oferta": "",
@@ -292,7 +292,7 @@
     {
       "id": "p-2ad0800e60f1",
       "nome": "Fone de Ouvido KZ EDX Pro X",
-      "categoria": "Acessórios",
+      "categoria": "Áudio e Fones",
       "marca": "KZ EDX PRO X",
       "descricao": "Fone intra-auricular KZ com fio para ouvir música e outros áudios.\n\nEncaixe intra-auricular para acomodar as ponteiras no ouvido.\nCabo com conexão P2 de 3,5 mm conforme a ficha.\nCabo removível que pode ser trocado separadamente.\nUso com fio sem depender de recarga.",
       "oferta": "",
@@ -318,9 +318,27 @@
       ]
     },
     {
+      "id": "p-mxxj9s21-hgssu",
+      "nome": "Growth Supplements Creatina",
+      "categoria": "Suplementos",
+      "marca": "Growth",
+      "descricao": "Sem sabor.\nComponente principal: creatina.\nSem glúten.\nConsumir junto com alimentos para facilitar sua assimilação.\nEste produto é um suplemento dietético, não um medicamento. Suplementa dietas insuficientes. Consulte o seu médico e/ou farmacêutico.",
+      "oferta": "ultimas",
+      "preco": 65.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261221142354-beec112320.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
       "id": "p-83cf851821a5",
       "nome": "JOGO DE CHAVE BOCA E ESTRELA 6 a 22MM",
-      "categoria": "Ferramentas",
+      "categoria": "Ferramentas e Oficina",
       "marca": "Black Tools",
       "descricao": "Jogo de chaves combinadas para apertar ou soltar porcas e parafusos.\n\nDoze chaves para diferentes medidas.\nFaixa de 6 a 22 mm.\nExtremidades de boca e estrela para escolher conforme o acesso à peça.\nPeças em aço.\nAcabamento cromado.",
       "oferta": "",
@@ -358,7 +376,7 @@
     {
       "id": "p-9e89b2a58438",
       "nome": "JOGO DE PANELAS ANTIADERENTE 10 PEÇAS MARROM",
-      "categoria": "Acessórios",
+      "categoria": "Casa e Cozinha",
       "marca": "",
       "descricao": "Jogo marrom de panelas antiaderentes para o preparo diário.\n\nPanelas de 1,5 e 2 litros para porções diferentes.\nCaçarolas de 2 e 2,7 litros para preparos maiores.\nDuas frigideiras fundas para frituras e refogados.\nFervedor separado para líquidos.\nTrês utensílios de nylon para usar com o revestimento.",
       "oferta": "ultimas",
@@ -381,7 +399,7 @@
     {
       "id": "p-667a96e6e4a4",
       "nome": "Kit 300 Peças Parafusos e Buchas",
-      "categoria": "Ferramentas",
+      "categoria": "Ferramentas e Oficina",
       "marca": "",
       "descricao": "Kit com parafusos e buchas para reparos e instalações.\n\nParafusos com comprimentos de 12 a 50 mm conforme a ficha.\nBuchas de 6 e 8 mm para usar com furação compatível.\nEstojo para guardar e separar as peças.",
       "oferta": "ultimas",
@@ -409,7 +427,7 @@
     {
       "id": "p-65b7330adf0e",
       "nome": "Kit de Ferramentas 46 peças com maleta",
-      "categoria": "Ferramentas",
+      "categoria": "Ferramentas e Oficina",
       "marca": "",
       "descricao": "Kit de 46 ferramentas com maleta para reparos e montagem.\n\nCatraca reversível para apertar e soltar.\nSoquetes para diferentes fixações.\nExtensões para pontos de acesso estreito.\nBits e chaves hexagonais para parafusos compatíveis.\nMaleta organizadora para transporte.",
       "oferta": "",
@@ -437,7 +455,7 @@
     {
       "id": "p-mww2cjq3-vkpu8",
       "nome": "Kit Parafusadeira e Furadeira de Impacto Mandril 10mm WF 700K10 W2 Wap com Maleta",
-      "categoria": "Ferramentas",
+      "categoria": "Ferramentas e Oficina",
       "marca": "",
       "descricao": "Furadeira e parafusadeira de impacto WAP WF 700K10 W2 para perfuração e montagem.\n\nMotor de 700 W.\nModo de impacto para alvenaria compatível.\nControle de velocidade para ajustar a rotação durante a tarefa.\nEmpunhadura auxiliar e limitador para apoiar e controlar a profundidade.\nMaleta com acessórios para guardar e transportar o conjunto.",
       "oferta": "",
@@ -475,7 +493,7 @@
     {
       "id": "p-mx0r11ru-ic8j4",
       "nome": "Lavadora de Alta Pressão Potente 1400W Vonder",
-      "categoria": "Ferramentas",
+      "categoria": "Ferramentas e Oficina",
       "marca": "Vonder",
       "descricao": "Lavadora Vonder LAV 1600 para limpar pisos, muros e veículos.\n\nPressão máxima de 1.600 psi para remover sujeira.\nBico ajustável entre jato concentrado e em leque.\nStop Total para desligar o motor ao soltar o gatilho.\nAlça e rodas para transportar o equipamento.\nAcessório para aplicação de detergente.",
       "oferta": "",
@@ -513,7 +531,7 @@
     {
       "id": "p-3bff5c95ce17",
       "nome": "Maleta de ferramentas Com 12 Ferramentas",
-      "categoria": "Ferramentas",
+      "categoria": "Ferramentas e Oficina",
       "marca": "",
       "descricao": "",
       "oferta": "",
@@ -551,7 +569,7 @@
     {
       "id": "p-mx0qmn6a-iu0vn",
       "nome": "Panelas Antiaderente 10 peças Coffe",
-      "categoria": "Casa",
+      "categoria": "Casa e Cozinha",
       "marca": "Imperial",
       "descricao": "Conjunto Imperial Coffe para cozinhar diferentes receitas no dia a dia.\n\nDez peças para organizar os principais preparos da cozinha.\nPanelas e caçarolas de tamanhos diferentes.\nDuas frigideiras de 18 e 20 cm.\nLeiteira separada para aquecer líquidos.\nTrês utensílios de nylon incluídos.",
       "oferta": "ultimas",
@@ -589,7 +607,7 @@
     {
       "id": "p-0fc7ea49895e",
       "nome": "PARAFUSADEIRA 48V + 2 BATERIAS",
-      "categoria": "Ferramentas",
+      "categoria": "Ferramentas e Oficina",
       "marca": "",
       "descricao": "Parafusadeira e furadeira sem fio cadastrada com duas baterias.\n\nDuas baterias incluídas para alternar durante o uso.\nDuas faixas de rotação para tarefas diferentes.\nMandril de aperto rápido de 10 mm.\nLuz LED na frente da ferramenta.\nBits e brocas para aplicações compatíveis.",
       "oferta": "",
@@ -622,7 +640,7 @@
     {
       "id": "p-86500427c49e",
       "nome": "PARAFUSADEIRA DEASOON",
-      "categoria": "Ferramentas",
+      "categoria": "Ferramentas e Oficina",
       "marca": "Deasson",
       "descricao": "Parafusadeira e furadeira Deasoon sem fio para perfuração e montagem.\n\nFunção de impacto para aplicações compatíveis.\nDois ajustes de velocidade.\nSeletor de torque para controlar o aperto.\nDuas baterias para alternar durante o trabalho.\nIluminação LED para enxergar a área de trabalho.",
       "oferta": "",
@@ -660,7 +678,7 @@
     {
       "id": "p-mwuocpe7-n3zxd",
       "nome": "Parafusadeira Furadeira De Impacto 21V",
-      "categoria": "Ferramentas",
+      "categoria": "Ferramentas e Oficina",
       "marca": "Black Tools",
       "descricao": "Parafusadeira e furadeira de impacto The Black Tools TB-21PZW para montagens e perfurações.\n\nMandril de aperto rápido de 10 mm.\nDuas faixas de velocidade para ajustar a rotação.\nRotação reversível para apertar e remover parafusos.\nAcompanha soquetes, brocas e pontas para diferentes tarefas.\nExtensor flexível para pontos de acesso estreito.",
       "oferta": "",
@@ -698,7 +716,7 @@
     {
       "id": "p-bfc4adb6f120",
       "nome": "RADIO MP3 FIRST",
-      "categoria": "Acessórios",
+      "categoria": "Automotivo e Moto",
       "marca": "",
       "descricao": "Rádio automotivo MP3 First Option para ouvir música e atender chamadas no carro.\n\nBluetooth para tocar áudio e atender chamadas.\nRádio FM para sintonizar estações.\nEntrada auxiliar P2 para ligar outra fonte de áudio.\nFormato de painel 1 DIN.",
       "oferta": "",
@@ -721,7 +739,7 @@
     {
       "id": "p-1d1962cac7dc",
       "nome": "Relogio com Gps+strava+Alexa",
-      "categoria": "Acessórios",
+      "categoria": "Relógios",
       "marca": "",
       "descricao": "Smartwatch Bettdow IDW26 com GPS para acompanhar atividades físicas.\n\nGPS integrado para registrar trajetos em atividades compatíveis.\nContagem de passos e distância para acompanhar o movimento.\nChamadas por Bluetooth com celular compatível.\nAlexa integrada para comandos compatíveis.\nTela sensível ao toque para navegar entre funções.",
       "oferta": "ultimas",
@@ -759,7 +777,7 @@
     {
       "id": "p-d616af2804e8",
       "nome": "Relógio Masculino VA VA VOOM",
-      "categoria": "Acessórios",
+      "categoria": "Relógios",
       "marca": "",
       "descricao": "Relógio masculino VAVA VOOM para uso diário.\n\nMovimento de quartzo.\nCalendário para consultar a data.\nMostrador de 46 mm.\nPulseira de couro conforme a ficha.\nFivela de aço inoxidável.",
       "oferta": "",
@@ -787,7 +805,7 @@
     {
       "id": "p-1a7e71f06908",
       "nome": "Torneira de Parede",
-      "categoria": "Acessórios",
+      "categoria": "Ferramentas e Oficina",
       "marca": "",
       "descricao": "Torneira de parede flexível com duplo jato (concentrado e chuveirinho). Alcança cantos difíceis da cuba e ajuda a economizar água.",
       "oferta": "",
@@ -815,7 +833,7 @@
     {
       "id": "p-7d4fcc3bab95",
       "nome": "UGREEN - Cartão Rastreador",
-      "categoria": "Acessórios",
+      "categoria": "Eletrônicos e Informática",
       "marca": "",
       "descricao": "Rastreador inteligente Bluetooth UGREEN FineTrack Duo (modelo CM916) com certificação dupla nativa para Apple Find My (iOS 14.5+) e Google Find Hub (Android), permitindo localizar chaves, mochilas, malas de viagem, bicicletas e veículos em tempo real sem mensalidade e sem chip. Equipado com bateria interna recarregável via USB Tipo-C com autonomia de até 365 dias por carga, alarme sonoro de alta",
       "oferta": "",
