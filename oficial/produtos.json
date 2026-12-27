@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-26T16:56:47-03:00",
+  "gerado_em": "2026-12-27T15:12:08-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -453,6 +453,44 @@
       ]
     },
     {
+      "id": "p-mxl3wxqh-pwa6h",
+      "nome": "Kit Jogo De Ferramentas Completo C/ Soquetes",
+      "categoria": "Ferramentas e Oficina",
+      "marca": "The Black Tools",
+      "descricao": "Kit The Black Tools para montagens e pequenos reparos.\n\nJogo de 40 peças com catraca reversível e soquetes.\nAlicates para segurar, cortar e prensar terminais.\nChaves Allen, bits e chaves de precisão para diferentes encaixes.\nTrena de 3,5 metros e nível para medir e alinhar.\nMartelo unha para pregar e remover pregos.",
+      "oferta": "",
+      "preco": 149.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261227150658-f5eb7b6043.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261227150657-0f587641dc.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261227150657-184c40e58a.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261227150658-e6be6e9b5f.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261227150658-589f26b191.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
       "id": "p-mww2cjq3-vkpu8",
       "nome": "Kit Parafusadeira e Furadeira de Impacto Mandril 10mm WF 700K10 W2 Wap com Maleta",
       "categoria": "Ferramentas e Oficina",
@@ -524,6 +562,67 @@
         {
           "tipo": "imagem",
           "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261210161337-ffee1c9eba.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-mxkmopu1-4thbd",
+      "nome": "Lavadora de Alta Pressão Wap 1400W",
+      "categoria": "Ferramentas e Oficina",
+      "marca": "Wap",
+      "descricao": "Lavadora WAP Ágil 1800 para limpar pisos, calçadas e veículos.\n\nPressão de até 1.300 PSI para remover sujeira das superfícies.\nJato em leque para áreas maiores ou concentrado para pontos específicos.\nSistema Stop Total, que desliga o motor ao soltar o gatilho.\nMangueira de 3 metros para movimentar a pistola durante a limpeza.\nCabo elétrico de 5 metros para alcançar áreas mais afastadas da tomada.",
+      "oferta": "ultimas",
+      "preco": 380.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261227150850-5fe4642103.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261227150850-7a97a6a55a.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261227150850-86deca7afd.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261227150850-3bc6253bdb.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261227150850-18e432f336.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-mxkmkbbo-jy13c",
+      "nome": "Liquidificador Mondial Turbo Power",
+      "categoria": "Casa e Cozinha",
+      "marca": "Mondial",
+      "descricao": "Liquidificador Mondial Turbo Power para preparar sucos, vitaminas, molhos e massas leves.\n\nMotor de 550 W para misturar e triturar os ingredientes.\nJarra de 2,2 litros de capacidade total, com 1,6 litro de capacidade útil.\nFiltro em inox para separar sementes e bagaço.\nTrês velocidades e função pulsar para ajustar a textura da receita.\nFunção de autolimpeza que facilita a higienização da jarra.",
+      "oferta": "ultimas",
+      "preco": 140.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261227151038-4c6b83bca8.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261227151038-ba076386eb.jpg",
           "legenda": ""
         }
       ]
