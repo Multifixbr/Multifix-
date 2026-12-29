@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-27T15:12:18-03:00",
+  "gerado_em": "2026-12-29T17:09:02-03:00",
   "produtos": [
     {
       "id": "p-67e7ad20d8e1",
@@ -402,7 +402,7 @@
       "categoria": "Ferramentas e Oficina",
       "marca": "",
       "descricao": "Kit com parafusos e buchas para reparos e instalações.\n\nParafusos com comprimentos de 12 a 50 mm conforme a ficha.\nBuchas de 6 e 8 mm para usar com furação compatível.\nEstojo para guardar e separar as peças.",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 40.0,
       "preco_antigo": null,
       "status": "disponivel",
@@ -610,10 +610,10 @@
       "categoria": "Casa e Cozinha",
       "marca": "Mondial",
       "descricao": "Liquidificador Mondial Turbo Power para preparar sucos, vitaminas, molhos e massas leves.\n\nMotor de 550 W para misturar e triturar os ingredientes.\nJarra de 2,2 litros de capacidade total, com 1,6 litro de capacidade útil.\nFiltro em inox para separar sementes e bagaço.\nTrês velocidades e função pulsar para ajustar a textura da receita.\nFunção de autolimpeza que facilita a higienização da jarra.",
-      "oferta": "ultimas",
+      "oferta": "",
       "preco": 140.0,
       "preco_antigo": null,
-      "status": "disponivel",
+      "status": "esgotado",
       "fotos": [
         {
           "tipo": "imagem",
