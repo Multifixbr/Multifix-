@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-30T11:26:43-03:00",
+  "gerado_em": "2026-12-30T11:31:44-03:00",
   "produtos": [
     {
       "id": "p-mxiwuu65-mc6ho",
@@ -216,6 +216,29 @@
         {
           "tipo": "imagem",
           "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122135626-df2ec0fd6b.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-mxix41m4-ic8ty",
+      "nome": "Conjunto Panelas Antiaderente 10 Peças - Cereja",
+      "categoria": "Casa e Cozinha",
+      "marca": "Teflon",
+      "descricao": "Conjunto antiaderente de 10 peças para receitas do dia a dia.\n\nRevestimento de 5 camadas que evita que os alimentos grudem e facilita a limpeza.\nDez peças com panelas, caçarolas, frigideiras, fervedor e utensílios.\nTampas de vidro para acompanhar o cozimento, com saída para o vapor.\nCabos e pegadores de baquelite para manuseio durante o preparo.\nUtensílios de nylon que ajudam a preservar o revestimento.",
+      "oferta": "ultimas",
+      "preco": 249.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261230113023-970b0a0658.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261230113023-b03141cb0b.jpg",
           "legenda": ""
         }
       ]
