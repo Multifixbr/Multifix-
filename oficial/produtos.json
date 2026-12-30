@@ -1,6 +1,34 @@
 {
-  "gerado_em": "2026-12-29T17:09:02-03:00",
+  "gerado_em": "2026-12-30T11:26:43-03:00",
   "produtos": [
+    {
+      "id": "p-mxiwuu65-mc6ho",
+      "nome": "Bomba Elétrica Portátil Digital",
+      "categoria": "Ferramentas e Oficina",
+      "marca": "",
+      "descricao": "Inflador elétrico portátil para calibrar pneus de carros, motos e bicicletas.\n\nVisor digital para acompanhar a pressão.\nRecarga USB tipo C para usar carregadores compatíveis.\nFormato portátil para levar no carro ou na bolsa de ferramentas.\nFluxo informado de 25 litros por minuto.\nCorpo em ABS para transportar no dia a dia.",
+      "oferta": "",
+      "preco": 190.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261230112433-01a7bffaf1.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261230112433-3083bc7a7b.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261230112433-41688dad38.jpg",
+          "legenda": ""
+        }
+      ]
+    },
     {
       "id": "p-67e7ad20d8e1",
       "nome": "Caixa de som Bluetooth Portátil 50W",
@@ -948,6 +976,29 @@
         {
           "tipo": "imagem",
           "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261122144408-e0979b8316.jpg",
+          "legenda": ""
+        }
+      ]
+    },
+    {
+      "id": "p-my04lvva-np215",
+      "nome": "Ventilador de Mesa Mondial 40cm",
+      "categoria": "Eletrônicos e Informática",
+      "marca": "Mondial",
+      "descricao": "",
+      "oferta": "",
+      "preco": 200.0,
+      "preco_antigo": null,
+      "status": "disponivel",
+      "fotos": [
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261230112606-23d5ca83e8.jpg",
+          "legenda": ""
+        },
+        {
+          "tipo": "imagem",
+          "url": "https://multifixbr.github.io/Multifix-/teste/fotos/foto-20261230112607-3b49bce3e4.jpg",
           "legenda": ""
         }
       ]
