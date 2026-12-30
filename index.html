@@ -256,7 +256,14 @@ try {
   if (Array.isArray(salvo) && salvo.length) PRODUTOS = salvo;
 } catch(e){}
 
-const CATS = ["Todos","Ferramentas","Acessórios","Eletrônicos","Utilidades"];
+// Os filtros acompanham as categorias dos produtos publicados pelo sistema.
+function categoriasDisponiveis(){
+  return ["Todos", ...[...new Set(visiveis().map(p => p.cat).filter(c => c && c !== "Todos"))]
+    .sort((a, b) => a.localeCompare(b, "pt-BR"))];
+}
+function textoCategoria(c){
+  return String(c).replace(/[&<>"']/g, ch => ({"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"}[ch]));
+}
 const GARANTIA = "Garantia de 7 dias. Se tiver qualquer problema, fale com a gente pelo WhatsApp.";
 // ======================================================================
 
@@ -436,13 +443,15 @@ function ordenar(lista){
 }
 
 function vitrine(){
+  const categorias = categoriasDisponiveis();
+  if (!categorias.includes(catAtual)) catAtual = "Todos";
   const q = norm(busca);
   const lista = ordenar(visiveis().filter(p =>
     (catAtual === "Todos" || p.cat === catAtual) &&
     (!q || norm(p.nome).includes(q) || norm(p.desc || "").includes(q))
   ));
-  const chips = CATS.map(c =>
-    `<button class="chip ${c === catAtual ? "on" : ""}" onclick="filtrar('${c}')">${c}</button>`).join("");
+  const chips = categorias.map(c =>
+    `<button class="chip ${c === catAtual ? "on" : ""}" type="button" aria-pressed="${c === catAtual}">${textoCategoria(c)}</button>`).join("");
   const destaque = LAYOUT === "b" && catAtual === "Todos" && !q && lista.length;
   const hero = destaque ? `
     <div class="hero-b"><small>BLACK FRIDAY</small><h2>Ofertas de pronta entrega</h2><p>Preço especial enquanto durar a promoção. Garanta o seu.</p></div>` : "";
@@ -452,6 +461,9 @@ function vitrine(){
     <div class="filters">${chips}</div>
     ${hero}
     <h2 class="vit-t">Produtos disponíveis</h2><div class="grid">${lista.length ? cards : '<div class="empty">Nenhum produto encontrado.</div>'}</div>`;
+  document.querySelectorAll(".filters .chip").forEach((button, index) => {
+    button.addEventListener("click", () => filtrar(categorias[index]));
+  });
   const inp = document.querySelector(".search");
   if (busca && inp){ inp.focus(); inp.setSelectionRange(busca.length, busca.length); }
 }
